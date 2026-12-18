@@ -39,7 +39,6 @@ main() {
     echo "Runner Name: ${RUNNER_NAME}"
     echo "Runner UID: ${RUNNER_UUID}"
     echo "Runner OAuth ID: ${OAUTH_CLIENT_ID}"
-    echo "Runner OAuth Secret: ${OAUTH_CLIENT_SECRET}"
     echo "==============================="
 
     cd /opt/atlassian/pipelines/runner || exit 1
